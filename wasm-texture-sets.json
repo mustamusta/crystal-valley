@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "sets": [
+    {"name": "bc", "features": ["texture-compression-bc"], "only": ["TowerDefense/Content/Paks/TowerDefense-Wasm.pak", "TowerDefense/Content/Paks/TowerDefense-Wasm.ucas", "TowerDefense/Content/Paks/TowerDefense-Wasm.utoc"]},
+    {"name": "astc", "features": ["texture-compression-astc"], "folder": "ASTC", "files": ["TowerDefense/Content/Paks/ASTC/TowerDefense-Wasm_ASTC.pak", "TowerDefense/Content/Paks/ASTC/TowerDefense-Wasm_ASTC.ucas", "TowerDefense/Content/Paks/ASTC/TowerDefense-Wasm_ASTC.utoc"]}
+  ]
+}
